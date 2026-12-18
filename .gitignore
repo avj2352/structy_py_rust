@@ -1,0 +1,17 @@
+# ignore folders
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+.venv/
+venv/
+target/
+release/
+
+
+# ignore files
+*.egg-info
+.DS_Store
+.env
+Makefile
